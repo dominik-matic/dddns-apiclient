@@ -1,6 +1,6 @@
 package apiclient
 
-const DDDNS_HOST = "dominikmatic.com"
+const DDDNS_HOST = "ns1.dominikmatic.com"
 const DDDNS_PORT = "53535"
 const DEFAULT_TOKEN_PATH = "./token"
 
